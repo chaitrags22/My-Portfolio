@@ -1,0 +1,723 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Chaitra GS | Portfolio</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"/>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+scroll-behavior:smooth;
+font-family:'Segoe UI',sans-serif;
+}
+
+body{
+background:#f8f9fa;
+overflow-x:hidden;
+}
+
+/* Navbar */
+
+.navbar{
+background:#000;
+}
+
+.navbar-brand{
+font-size:28px;
+font-weight:bold;
+color:white !important;
+}
+
+.nav-link{
+color:white !important;
+margin-left:15px;
+font-weight:500;
+}
+
+.nav-link:hover{
+color:#0d6efd !important;
+}
+
+/* Hero Section */
+
+.hero{
+height:100vh;
+background:
+linear-gradient(rgba(0,0,0,.7),rgba(0,0,0,.7)),
+url('https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=1600');
+background-size:cover;
+background-position:center;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+color:white;
+}
+
+.hero h1{
+font-size:70px;
+font-weight:700;
+}
+
+.hero span{
+color:#0d6efd;
+}
+
+.hero p{
+font-size:22px;
+margin-top:15px;
+}
+
+.btn-custom{
+padding:12px 30px;
+font-size:18px;
+margin-top:20px;
+border-radius:50px;
+}
+
+/* Section */
+
+section{
+padding:80px 0;
+}
+
+.section-title{
+text-align:center;
+margin-bottom:50px;
+}
+
+.section-title h2{
+font-weight:700;
+font-size:40px;
+}
+
+.section-title p{
+color:#666;
+}
+
+/* About */
+
+.about-card{
+background:white;
+padding:40px;
+border-radius:20px;
+box-shadow:0 10px 30px rgba(0,0,0,.1);
+}
+
+.about-card p{
+line-height:2;
+font-size:17px;
+}
+
+/* Skills */
+
+.skill-card{
+background:white;
+padding:30px;
+border-radius:20px;
+text-align:center;
+height:100%;
+transition:.4s;
+box-shadow:0 10px 25px rgba(0,0,0,.08);
+}
+
+.skill-card:hover{
+transform:translateY(-10px);
+}
+
+.skill-card i{
+font-size:50px;
+color:#0d6efd;
+margin-bottom:15px;
+}
+
+/* Projects */
+
+.project-card{
+border:none;
+overflow:hidden;
+border-radius:20px;
+box-shadow:0 10px 25px rgba(0,0,0,.1);
+transition:.4s;
+height:100%;
+}
+
+.project-card:hover{
+transform:translateY(-10px);
+}
+
+.project-card img{
+height:250px;
+object-fit:cover;
+}
+
+/* Certificates */
+
+.cert-card{
+background:white;
+padding:30px;
+border-radius:20px;
+box-shadow:0 10px 25px rgba(0,0,0,.1);
+transition:.4s;
+height:100%;
+}
+
+.cert-card:hover{
+transform:translateY(-8px);
+}
+
+.cert-card i{
+font-size:50px;
+color:gold;
+margin-bottom:15px;
+}
+
+/* Contact */
+
+.contact-box{
+background:white;
+padding:40px;
+border-radius:20px;
+box-shadow:0 10px 25px rgba(0,0,0,.1);
+}
+
+.form-control{
+padding:12px;
+border-radius:10px;
+}
+
+footer{
+background:black;
+color:white;
+text-align:center;
+padding:20px;
+margin-top:40px;
+}
+
+@media(max-width:768px){
+
+.hero h1{
+font-size:42px;
+}
+
+.hero p{
+font-size:18px;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- Navbar -->
+
+<nav class="navbar navbar-expand-lg fixed-top">
+<div class="container">
+
+<a class="navbar-brand" href="#">Chaitra GS</a>
+
+<button class="navbar-toggler bg-white"
+type="button"
+data-bs-toggle="collapse"
+data-bs-target="#menu">
+
+<span class="navbar-toggler-icon"></span>
+
+</button>
+
+<div class="collapse navbar-collapse" id="menu">
+
+<ul class="navbar-nav ms-auto">
+
+<li class="nav-item">
+<a class="nav-link" href="#home">Home</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="#about">About</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="#skills">Skills</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="#projects">Projects</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="#certificates">Certificates</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="#contact">Contact</a>
+</li>
+
+</ul>
+
+</div>
+</div>
+</nav>
+
+<!-- Hero -->
+
+<section class="hero" id="home">
+
+<div>
+
+<h1>Hello, I'm <span>Chaitra GS</span></h1>
+
+<p>MCA Student | Frontend Developer | Web Developer</p>
+
+<a href="#about" class="btn btn-primary btn-custom">
+Explore Portfolio
+</a>
+
+</div>
+
+</section>
+
+<!-- About -->
+
+<section id="about">
+
+<div class="container">
+
+<div class="section-title">
+<h2>About Me</h2>
+<p>Get To Know Me</p>
+</div>
+
+<div class="about-card">
+
+<p>
+
+I am <b>Chaitra GS</b>, an enthusiastic and passionate MCA student with a strong interest in Web Development and Software Engineering. I enjoy creating modern, responsive, and user-friendly websites using the latest frontend technologies.
+
+I possess solid knowledge in HTML, CSS, JavaScript, Bootstrap, and backend technologies, enabling me to build complete web applications. I am a quick learner, problem solver, and team player who continuously seeks opportunities to enhance technical skills and gain real-world industry experience.
+
+My goal is to contribute to innovative projects, develop scalable solutions, and build a successful career as a Full Stack Developer in the IT industry.
+
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- Skills -->
+
+<section id="skills" style="background:#eef4ff;">
+
+<div class="container">
+
+<div class="section-title">
+<h2>My Skills</h2>
+<p>Technologies I Work With</p>
+</div>
+
+<div class="row g-4">
+
+<div class="col-md-6">
+
+<div class="skill-card">
+
+<i class="fas fa-code"></i>
+
+<h4>Frontend Skills</h4>
+
+<hr>
+
+<p>
+HTML <br>
+CSS <br>
+JavaScript <br>
+Bootstrap
+</p>
+
+</div>
+
+</div>
+
+<div class="col-md-6">
+
+<div class="skill-card">
+
+<i class="fas fa-server"></i>
+
+<h4>Backend Skills</h4>
+
+<hr>
+
+<p>
+Node.js <br>
+Express.js <br>
+MongoDB <br>
+REST API <br>
+JSON
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- Projects -->
+
+<section id="projects">
+
+<div class="container">
+
+<div class="section-title">
+<h2>Projects</h2>
+<p>My Academic & Personal Projects</p>
+</div>
+
+<div class="row g-4">
+
+<!-- Project 1 -->
+
+<div class="col-lg-3 col-md-6">
+
+<div class="card project-card">
+
+<img src="https://images.unsplash.com/photo-1555949963-aa79dcee981c"
+class="card-img-top">
+
+<div class="card-body">
+
+<h5>AI Resume Screening</h5>
+
+<p>
+AI-powered system that filters and analyzes resumes based on job requirements.
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- Project 2 -->
+
+<div class="col-lg-3 col-md-6">
+
+<div class="card project-card">
+
+<img src="https://images.unsplash.com/photo-1554224155-6726b3ff858f"
+class="card-img-top">
+
+<div class="card-body">
+
+<h5>Expense Tracker</h5>
+
+<p>
+Track income, expenses, and financial records with reports and analytics.
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- Project 3 -->
+
+<div class="col-lg-3 col-md-6">
+
+<div class="card project-card">
+
+<img src="https://images.unsplash.com/photo-1488521787991-ed7bbaae773c"
+class="card-img-top">
+
+<div class="card-body">
+
+<h5>Food Donation System</h5>
+
+<p>
+Platform connecting food donors with NGOs and needy people.
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- Project 4 -->
+
+<div class="col-lg-3 col-md-6">
+
+<div class="card project-card">
+
+<img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3"
+class="card-img-top">
+
+<div class="card-body">
+
+<h5>Internship Virtual Management System</h5>
+
+<p>
+A complete internship management platform for students, mentors, project tracking, and reports.
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- Certificates -->
+
+<section id="certificates" style="background:#eef4ff;">
+
+<div class="container">
+
+<div class="section-title">
+<h2>Certificates</h2>
+<p>Professional Certifications & Simulations</p>
+</div>
+
+<div class="row g-4">
+
+<div class="col-md-6 col-lg-3">
+<div class="cert-card text-center">
+
+<i class="fas fa-award"></i>
+
+<h5>JP Morgan Chase & Co</h5>
+
+<p>Software Engineer Job Simulation</p>
+
+</div>
+</div>
+
+<div class="col-md-6 col-lg-3">
+<div class="cert-card text-center">
+
+<i class="fas fa-award"></i>
+
+<h5>Walmart Global Tech</h5>
+
+<p>Software Engineer Job Simulation</p>
+
+</div>
+</div>
+
+<div class="col-md-6 col-lg-3">
+<div class="cert-card text-center">
+
+<i class="fas fa-award"></i>
+
+<h5>SkyScanner</h5>
+
+<p>Advanced Software Engineer Job Simulation</p>
+
+</div>
+</div>
+
+<div class="col-md-6 col-lg-3">
+<div class="cert-card text-center">
+
+<i class="fas fa-award"></i>
+
+<h5>IBM</h5>
+
+<p>Web Developer Certificate</p>
+
+</div>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- Contact -->
+
+<section id="contact" class="py-5 bg-light">
+
+    <div class="container">
+
+        <div class="section-title">
+            <h2>Contact Me</h2>
+            <p>Feel Free To Send Me A Message</p>
+        </div>
+
+        <div class="row justify-content-center">
+
+            <div class="col-lg-8">
+
+                <div class="contact-box">
+
+                    <form id="contactForm">
+
+                        <div class="mb-3">
+                            <input
+                                type="text"
+                                id="name"
+                                class="form-control"
+                                placeholder="Your Name"
+                                required>
+                        </div>
+
+                        <div class="mb-3">
+                            <input
+                                type="email"
+                                id="email"
+                                class="form-control"
+                                placeholder="Your Email"
+                                required>
+                        </div>
+
+                        <div class="mb-3">
+                            <textarea
+                                id="message"
+                                rows="5"
+                                class="form-control"
+                                placeholder="Your Message"
+                                required></textarea>
+                        </div>
+
+                        <button
+                            type="submit"
+                            class="btn btn-primary w-100">
+                            Send Message
+                        </button>
+
+                    </form>
+
+                </div>
+
+                <div id="successMsg"
+                     class="alert alert-success mt-3 d-none">
+                     Message Sent Successfully!
+                </div>
+
+                <div class="mt-5">
+
+                    <h3 class="text-center mb-4">
+                        Received Messages
+                    </h3>
+
+                    <div id="messagesContainer"></div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- Footer -->
+
+<footer>
+    <p>© 2026 Chaitra GS | Portfolio Website</p>
+</footer>
+
+<script>
+
+document.getElementById("contactForm").addEventListener("submit", async function(e){
+
+    e.preventDefault();
+
+    const data = {
+        name: document.getElementById("name").value,
+        email: document.getElementById("email").value,
+        message: document.getElementById("message").value
+    };
+
+    try{
+
+        await fetch("http://localhost:5000/contact",{
+            method:"POST",
+            headers:{
+                "Content-Type":"application/json"
+            },
+            body:JSON.stringify(data)
+        });
+
+        document.getElementById("successMsg").classList.remove("d-none");
+
+        document.getElementById("contactForm").reset();
+
+        loadMessages();
+
+    }catch(error){
+
+        alert("Start Node Server First");
+
+    }
+
+});
+
+async function loadMessages(){
+
+    try{
+
+        const response = await fetch("http://localhost:5000/messages");
+
+        const messages = await response.json();
+
+        let html = "";
+
+        messages.reverse().forEach(msg=>{
+
+            html += `
+            <div class="card shadow-sm mb-3">
+                <div class="card-body">
+                    <h5>${msg.name}</h5>
+                    <p><strong>Email:</strong> ${msg.email}</p>
+                    <p>${msg.message}</p>
+                </div>
+            </div>
+            `;
+
+        });
+
+        document.getElementById("messagesContainer").innerHTML = html;
+
+    }catch(error){
+
+        console.log(error);
+
+    }
+
+}
+
+loadMessages();
+
+</script>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>   
